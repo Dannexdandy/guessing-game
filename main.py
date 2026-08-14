@@ -9,8 +9,10 @@ def main() -> None:
         if guess == secret:
             print(f"Correct! The number was {secret}.")
             break
+        elif guess < secret:
+            print(f"Too Low. Try again!")
         else:
-            print(f"Nope, it was {secret}. Try again!")
+            print(f"Too High. Try again!")
 
 if __name__ == "__main__":
     main()
