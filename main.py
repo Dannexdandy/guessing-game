@@ -2,12 +2,15 @@ import random
 
 def main() -> None:
     secret = random.randint(1,10)
+    attempts = 0
 
     #print(f"{secret}")  # This line is for debugging purposes; remove it in production
     while True:
         guess = int(input("Guess a number between 1 and 10:"))
+        attempts += 1
         if guess == secret:
             print(f"Correct! The number was {secret}.")
+            print(f"It took {attempts} attempts to guess the number.")
             break
         elif guess < secret:
             print(f"Too Low. Try again!")
