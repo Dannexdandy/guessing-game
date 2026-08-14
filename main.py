@@ -19,7 +19,7 @@ def play_game() -> None:
 
 
 def main() -> None:
-    print("Welcome to the Guessing game")
+    print("===== Welcome to the Guessing Game! =====")
     while True:
         play_game()
         again = input("Play again? (y/n):")
