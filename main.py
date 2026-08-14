@@ -1,6 +1,6 @@
 import random
 
-def main() -> None:
+def play_game() -> None:
     secret = random.randint(1,10)
     attempts = 0
 
@@ -16,6 +16,18 @@ def main() -> None:
             print(f"Too Low. Try again!")
         else:
             print(f"Too High. Try again!")
+
+
+def main() -> None:
+    print("Welcome to the Guessing game")
+    while True:
+        play_game()
+        again = input("Play again? (y/n):")
+        if again != "y":
+            print("Thanks for playing!")
+            break
+
+
 
 if __name__ == "__main__":
     main()
