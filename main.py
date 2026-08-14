@@ -2,11 +2,15 @@ import random
 
 def main() -> None:
     secret = random.randint(1,10)
-    guess = int(input("Guess a number between 1 and 10:"))
-    if guess == secret:
-        print(f"Correct! The number was {secret}.")
-    else:
-        print(f"Nope, it was {secret}.")
+
+    #print(f"{secret}")  # This line is for debugging purposes; remove it in production
+    while True:
+        guess = int(input("Guess a number between 1 and 10:"))
+        if guess == secret:
+            print(f"Correct! The number was {secret}.")
+            break
+        else:
+            print(f"Nope, it was {secret}. Try again!")
 
 if __name__ == "__main__":
     main()
